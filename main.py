@@ -1,15 +1,14 @@
-def count_backward(n):
-    while n != -1:
-        print(n)
-        n -= 1
+def count_backward(num):
+    while num != -1:
+        print(num)
+        num -= 1
 
 
 try:
     n = int(input("Введите целое положительное число число: "))
-except ValueError:
-    print("Число введено некорректно!")
-else:
     if n > 0:
         count_backward(n)
     else:
         print("Число не является положительным")
+except ValueError:
+    print("Число введено некорректно!")
